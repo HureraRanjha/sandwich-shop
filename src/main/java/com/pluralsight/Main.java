@@ -18,6 +18,15 @@ public class Main
             basePrice = 8.95;
         }
 
+        System.out.println("Would you like the sandwich loaded (yes/no): ");
+        String loaded = myScanner.nextLine();
+
+        if(loaded.equals("yes"))
+        {
+            if(size == 1) basePrice += 1;
+            else basePrice += 1.75;
+        }
+
         System.out.print("What is your age: ");
         int userAge = Integer.parseInt(myScanner.nextLine());
         double discount = 0;
